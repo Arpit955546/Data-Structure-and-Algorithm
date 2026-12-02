@@ -39,6 +39,7 @@
 | [0931-minimum-falling-path-sum](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/0931-minimum-falling-path-sum) |
 | [1049-last-stone-weight-ii](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/1049-last-stone-weight-ii) |
 | [1140-stone-game-ii](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/1140-stone-game-ii) |
+| [1202-smallest-string-with-swaps](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/1202-smallest-string-with-swaps) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1386-cinema-seat-allocation](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/1386-cinema-seat-allocation) |
 | [1406-stone-game-iii](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/1406-stone-game-iii) |
@@ -73,6 +74,7 @@
 | [0268-missing-number](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/0268-missing-number) |
 | [0414-third-maximum-number](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/0414-third-maximum-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/0628-maximum-product-of-three-numbers) |
+| [1202-smallest-string-with-swaps](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/1202-smallest-string-with-swaps) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
@@ -93,6 +95,7 @@
 | [0131-palindrome-partitioning](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/0131-palindrome-partitioning) |
 | [0474-ones-and-zeroes](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/0474-ones-and-zeroes) |
 | [0678-valid-parenthesis-string](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/0678-valid-parenthesis-string) |
+| [1202-smallest-string-with-swaps](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/1202-smallest-string-with-swaps) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/3090-maximum-length-substring-with-two-occurrences) |
@@ -103,6 +106,7 @@
 |  |
 | ------- |
 | [0079-word-search](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/0079-word-search) |
+| [1202-smallest-string-with-swaps](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/1202-smallest-string-with-swaps) |
 ## Matrix
 |  |
 | ------- |
@@ -175,6 +179,7 @@
 | [0268-missing-number](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/0268-missing-number) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0740-delete-and-earn](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/0740-delete-and-earn) |
+| [1202-smallest-string-with-swaps](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/1202-smallest-string-with-swaps) |
 | [1386-cinema-seat-allocation](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/1386-cinema-seat-allocation) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [2965-find-missing-and-repeated-values](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/2965-find-missing-and-repeated-values) |
@@ -203,6 +208,7 @@
 | ------- |
 | [0279-perfect-squares](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/0279-perfect-squares) |
 | [0322-coin-change](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/0322-coin-change) |
+| [1202-smallest-string-with-swaps](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/1202-smallest-string-with-swaps) |
 ## Greedy
 |  |
 | ------- |
@@ -302,4 +308,8 @@
 |  |
 | ------- |
 | [0678-valid-parenthesis-string](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/0678-valid-parenthesis-string) |
+## Union-Find
+|  |
+| ------- |
+| [1202-smallest-string-with-swaps](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/1202-smallest-string-with-swaps) |
 <!---LeetCode Topics End-->
