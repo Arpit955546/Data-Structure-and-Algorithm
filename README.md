@@ -102,6 +102,7 @@
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/3348-smallest-divisible-digit-product-ii) |
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/3518-smallest-palindromic-rearrangement-ii) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -238,6 +239,7 @@
 | ------- |
 | [0258-add-digits](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/0258-add-digits) |
 | [1920-build-array-from-permutation](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/1920-build-array-from-permutation) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -306,6 +308,7 @@
 |  |
 | ------- |
 | [0678-valid-parenthesis-string](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/0678-valid-parenthesis-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Bracket Sequences
 |  |
 | ------- |
