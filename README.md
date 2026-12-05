@@ -4,6 +4,7 @@
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/0001-two-sum) |
 | [0046-permutations](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/0047-permutations-ii) |
 | [0063-unique-paths-ii](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/0063-unique-paths-ii) |
@@ -176,6 +177,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/0001-two-sum) |
 | [0169-majority-element](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/0268-missing-number) |
