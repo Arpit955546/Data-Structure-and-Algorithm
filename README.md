@@ -48,6 +48,7 @@
 | [1480-running-sum-of-1d-array](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/1480-running-sum-of-1d-array) |
 | [1920-build-array-from-permutation](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/1920-build-array-from-permutation) |
 | [1991-find-the-middle-index-in-array](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/1991-find-the-middle-index-in-array) |
+| [2097-valid-arrangement-of-pairs](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/2097-valid-arrangement-of-pairs) |
 | [2574-left-and-right-sum-differences](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/2574-left-and-right-sum-differences) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [2965-find-missing-and-repeated-values](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/2965-find-missing-and-repeated-values) |
@@ -110,6 +111,7 @@
 | [0079-word-search](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/0079-word-search) |
 | [1202-smallest-string-with-swaps](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [2097-valid-arrangement-of-pairs](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/2097-valid-arrangement-of-pairs) |
 ## Matrix
 |  |
 | ------- |
@@ -323,6 +325,7 @@
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [2097-valid-arrangement-of-pairs](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/2097-valid-arrangement-of-pairs) |
 ## Topological Sort
 |  |
 | ------- |
@@ -331,4 +334,16 @@
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Eulerian Circuit
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/2097-valid-arrangement-of-pairs) |
+## Eulerian Path
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/2097-valid-arrangement-of-pairs) |
+## Semi-Eulerian Graph
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/2097-valid-arrangement-of-pairs) |
 <!---LeetCode Topics End-->
