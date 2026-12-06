@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/0001-two-sum) |
+| [0045-jump-game-ii](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/0045-jump-game-ii) |
 | [0046-permutations](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/0047-permutations-ii) |
 | [0055-jump-game](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/0055-jump-game) |
@@ -125,6 +126,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0045-jump-game-ii](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/0055-jump-game) |
 | [0062-unique-paths](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/0063-unique-paths-ii) |
@@ -223,6 +225,7 @@
 ## Greedy
 |  |
 | ------- |
+| [0045-jump-game-ii](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/0055-jump-game) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0678-valid-parenthesis-string](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/0678-valid-parenthesis-string) |
