@@ -53,6 +53,7 @@
 | [1991-find-the-middle-index-in-array](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/1991-find-the-middle-index-in-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/2256-minimum-average-difference) |
+| [2295-replace-elements-in-an-array](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/2301-match-substring-after-replacement) |
 | [2574-left-and-right-sum-differences](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/2574-left-and-right-sum-differences) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
@@ -198,6 +199,7 @@
 | [0740-delete-and-earn](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/0740-delete-and-earn) |
 | [1202-smallest-string-with-swaps](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/1202-smallest-string-with-swaps) |
 | [1386-cinema-seat-allocation](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/1386-cinema-seat-allocation) |
+| [2295-replace-elements-in-an-array](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/2301-match-substring-after-replacement) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [2965-find-missing-and-repeated-values](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/2965-find-missing-and-repeated-values) |
@@ -259,6 +261,7 @@
 | ------- |
 | [0258-add-digits](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/0258-add-digits) |
 | [1920-build-array-from-permutation](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/1920-build-array-from-permutation) |
+| [2295-replace-elements-in-an-array](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/2295-replace-elements-in-an-array) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Prefix Sum
 |  |
