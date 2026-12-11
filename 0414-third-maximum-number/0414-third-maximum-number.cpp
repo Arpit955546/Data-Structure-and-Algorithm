@@ -1,35 +1,25 @@
 class Solution {
 public:
     int thirdMax(vector<int>& nums) {
-        long long max = LLONG_MIN;
-        long long semax = LLONG_MIN;
-        long long third_max = LLONG_MIN;
-
-        // First max
-        for (int i = 0; i < nums.size(); i++) {
-            if (nums[i] > max) {
-                max = nums[i];
-            }
+      long long first=LLONG_MIN;
+      long long second=LLONG_MIN;
+      long long third=LLONG_MIN;
+      for(int i=0;i<nums.size();i++){
+        if(nums[i]>first){
+            third=second;
+            second=first;
+            first=nums[i];
         }
-
-        // Second max (distinct)
-        for (int i = 0; i < nums.size(); i++) {
-            if (nums[i] > semax && nums[i] < max) {
-                semax = nums[i];
-            }
+        if(nums[i]>second&&nums[i]<first){
+            third=second;
+            second=nums[i];
         }
-
-        // Third max (distinct)
-        for (int i = 0; i < nums.size(); i++) {
-            if (nums[i] > third_max && nums[i] < semax) {
-                third_max = nums[i];
-            }
+        if(nums[i]>third&&nums[i]<second){
+            third=nums[i];
         }
-
-        // If third max does not exist
-        if (third_max == LLONG_MIN)
-            return max;
-
-        return third_max;
+      } 
+      if(third!=LLONG_MIN) return third;
+      else 
+      return first; 
     }
 };
