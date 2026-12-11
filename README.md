@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/0001-two-sum) |
+| [0027-remove-element](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/0027-remove-element) |
 | [0045-jump-game-ii](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/0045-jump-game-ii) |
 | [0046-permutations](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/0047-permutations-ii) |
@@ -294,6 +295,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0027-remove-element](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/0027-remove-element) |
 | [0088-merge-sorted-array](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/0088-merge-sorted-array) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
