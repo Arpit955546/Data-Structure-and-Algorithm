@@ -43,6 +43,7 @@
 | [0746-min-cost-climbing-stairs](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/0746-min-cost-climbing-stairs) |
 | [0877-stone-game](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/0877-stone-game) |
 | [0931-minimum-falling-path-sum](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/0931-minimum-falling-path-sum) |
+| [1014-best-sightseeing-pair](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/1014-best-sightseeing-pair) |
 | [1049-last-stone-weight-ii](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/1049-last-stone-weight-ii) |
 | [1140-stone-game-ii](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/1140-stone-game-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/1202-smallest-string-with-swaps) |
@@ -163,6 +164,7 @@
 | [0746-min-cost-climbing-stairs](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/0746-min-cost-climbing-stairs) |
 | [0877-stone-game](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/0877-stone-game) |
 | [0931-minimum-falling-path-sum](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/0931-minimum-falling-path-sum) |
+| [1014-best-sightseeing-pair](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/1014-best-sightseeing-pair) |
 | [1049-last-stone-weight-ii](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/1049-last-stone-weight-ii) |
 | [1140-stone-game-ii](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/1140-stone-game-ii) |
 | [1406-stone-game-iii](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/1406-stone-game-iii) |
