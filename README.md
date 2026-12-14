@@ -58,6 +58,7 @@
 | [1920-build-array-from-permutation](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/1920-build-array-from-permutation) |
 | [1991-find-the-middle-index-in-array](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/1991-find-the-middle-index-in-array) |
 | [2016-maximum-difference-between-increasing-elements](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/2016-maximum-difference-between-increasing-elements) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/2295-replace-elements-in-an-array) |
@@ -138,6 +139,7 @@
 | [0064-minimum-path-sum](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/0064-minimum-path-sum) |
 | [0079-word-search](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/0079-word-search) |
 | [0931-minimum-falling-path-sum](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/0931-minimum-falling-path-sum) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2965-find-missing-and-repeated-values](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/2965-find-missing-and-repeated-values) |
 ## Dynamic Programming
 |  |
@@ -174,6 +176,7 @@
 | [1406-stone-game-iii](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/1406-stone-game-iii) |
 | [1510-stone-game-iv](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/1510-stone-game-iv) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 ## Math
 |  |
