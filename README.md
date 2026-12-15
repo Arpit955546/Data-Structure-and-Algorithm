@@ -57,6 +57,7 @@
 | [1480-running-sum-of-1d-array](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/1480-running-sum-of-1d-array) |
 | [1920-build-array-from-permutation](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/1920-build-array-from-permutation) |
 | [1991-find-the-middle-index-in-array](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/1991-find-the-middle-index-in-array) |
+| [1992-find-all-groups-of-farmland](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/1992-find-all-groups-of-farmland) |
 | [2016-maximum-difference-between-increasing-elements](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/2016-maximum-difference-between-increasing-elements) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/2097-valid-arrangement-of-pairs) |
@@ -131,6 +132,7 @@
 | [0079-word-search](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/0079-word-search) |
 | [1202-smallest-string-with-swaps](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1992-find-all-groups-of-farmland](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/1992-find-all-groups-of-farmland) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/2097-valid-arrangement-of-pairs) |
 ## Matrix
 |  |
@@ -139,6 +141,7 @@
 | [0064-minimum-path-sum](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/0064-minimum-path-sum) |
 | [0079-word-search](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/0079-word-search) |
 | [0931-minimum-falling-path-sum](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/0931-minimum-falling-path-sum) |
+| [1992-find-all-groups-of-farmland](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2965-find-missing-and-repeated-values](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/2965-find-missing-and-repeated-values) |
 ## Dynamic Programming
@@ -247,6 +250,7 @@
 | [0322-coin-change](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/0322-coin-change) |
 | [1202-smallest-string-with-swaps](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1992-find-all-groups-of-farmland](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/1992-find-all-groups-of-farmland) |
 ## Greedy
 |  |
 | ------- |
