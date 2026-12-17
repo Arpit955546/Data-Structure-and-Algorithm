@@ -56,6 +56,7 @@
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1480-running-sum-of-1d-array](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/1480-running-sum-of-1d-array) |
 | [1920-build-array-from-permutation](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/1920-build-array-from-permutation) |
+| [1929-concatenation-of-array](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/1929-concatenation-of-array) |
 | [1991-find-the-middle-index-in-array](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/1991-find-the-middle-index-in-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/1992-find-all-groups-of-farmland) |
 | [2016-maximum-difference-between-increasing-elements](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/2016-maximum-difference-between-increasing-elements) |
@@ -285,6 +286,7 @@
 | ------- |
 | [0258-add-digits](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/0258-add-digits) |
 | [1920-build-array-from-permutation](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/1920-build-array-from-permutation) |
+| [1929-concatenation-of-array](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/1929-concatenation-of-array) |
 | [2295-replace-elements-in-an-array](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/2295-replace-elements-in-an-array) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Arpit955546/Data-Structure-and-Algorithm/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Prefix Sum
